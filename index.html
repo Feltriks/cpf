@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de CPF Válido</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>🇧🇷 Gerador de CPF Válido</h1>
+        <p>Clique abaixo para gerar um CPF 100% válido conforme a Receita Federal</p>
+        
+        <div id="cpfDisplay" class="cpf-display">Clique em Gerar</div>
+        
+        <button onclick="gerarCPF()">Gerar Novo CPF</button>
+        <button onclick="copiarCPF()">Copiar CPF</button>
+        
+        <hr>
+        
+        <h2>Validador de CPF</h2>
+        <input type="text" id="cpfInput" placeholder="Digite o CPF (com ou sem pontos)" 
+               class="cpf-input">
+        <button onclick="validarCPF()">Validar CPF</button>
+        <div id="validResult" class="result"></div>
+        
+        <footer>
+            Feito com ❤️ para testes • Algoritmo oficial da Receita Federal
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
